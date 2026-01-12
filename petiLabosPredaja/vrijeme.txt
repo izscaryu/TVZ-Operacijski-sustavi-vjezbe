@@ -1,0 +1,15 @@
+root@vbox:/home/patrik/OS/labos4# time ./avioni
+Broj zauzetih sjedala: 80
+Broj slobodnih sjedala: 20
+
+real	0m10.017s
+user	0m0.000s
+sys	0m0.029s
+
+root@vbox:/home/patrik/OS/labos5# time ./avioniBuffed
+Broj zauzetih sjedala: 100
+Broj slobodnih sjedala: 0
+
+real	0m14.011s
+user	0m0.006s
+sys	0m0.018s

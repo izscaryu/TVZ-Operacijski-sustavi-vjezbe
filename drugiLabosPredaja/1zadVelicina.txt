@@ -1,0 +1,2 @@
+root@vbox:/home/patrik/OS/labos2# ls -al randomBrojeviEXE
+-rwxrwxr-x 1 root root  16120 Nov  7 15:11 randomBrojeviEXE
